@@ -1,0 +1,21 @@
+def create_letter(name, reason, sender):
+    letter = f"""
+Dear {name},
+
+I hope you are doing well.
+
+I am writing this letter regarding {reason}.
+
+Thank you for your time and consideration.
+
+Sincerely,
+{sender}
+"""
+    return letter
+
+# Input
+name = input("Enter recipient name: ")
+reason = input("Enter reason: ")
+sender = input("Enter your name: ")
+
+print(create_letter(name, reason, sender))
